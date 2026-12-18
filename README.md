@@ -18,7 +18,7 @@ You have only **one shuriken**: throw it, let it bounce off walls, floors and ce
 
 No download needed: play it right now in the [WebMSX](https://webmsx.org/) emulator.
 
-### [▶ PLAY RICOCHET NINJA IN YOUR BROWSER](https://webmsx.org/?MACHINE=MSX2P&ROM=https://raw.githubusercontent.com/pacocyborg/Ricochet_Ninja_MSX2/main/rom/ricochet_ninja.rom)
+### [▶ PLAY RICOCHET NINJA IN YOUR BROWSER](https://webmsx.org/?MACHINE=MSX2P&ROM=https://raw.githubusercontent.com/pacocyborg/Ricochet_Ninja_MSX2/main/rom/ricochet_ninja.rom&ROM_FORMAT=ASCII16)
 
 ## Download
 
@@ -80,7 +80,7 @@ openmsx -machine C-BIOS_MSX2+ -carta ricochet_ninja.rom -romtype ASCII16
 ```
 
 **Browser**
-- Use the [WebMSX link](https://webmsx.org/?MACHINE=MSX2P&ROM=https://raw.githubusercontent.com/pacocyborg/Ricochet_Ninja_MSX2/main/rom/ricochet_ninja.rom) above.
+- Use the [WebMSX link](https://webmsx.org/?MACHINE=MSX2P&ROM=https://raw.githubusercontent.com/pacocyborg/Ricochet_Ninja_MSX2/main/rom/ricochet_ninja.rom&ROM_FORMAT=ASCII16) above.
 
 ## Screenshots
 
